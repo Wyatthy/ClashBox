@@ -28,3 +28,18 @@ proxy_core/src/flclash/libflclash.so
 run.sh
 internalTesting
 profiler
+
+# Local signing material and developer environment
+/.sign/
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.p7b
+*.cer
+*.crt
+*.csr
+*.pem
+*.key
+.env
+.env.*
